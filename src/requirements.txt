@@ -1,0 +1,7 @@
+tensorflow==2.12
+numpy
+matplotlib
+opencv-python
+scikit-learn
+seaborn
+google-colab
